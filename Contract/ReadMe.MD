@@ -49,4 +49,4 @@ To empower individuals with *self-sovereign digital identities* and a *trustwort
 
 
 Contact address: 0xbb8b8C1a0440399Abd4A14A49611A1E7F88141a7
-Image address: blob:https://web.whatsapp.com/b5674b3e-f173-4679-89d8-37e85e83e977
+
