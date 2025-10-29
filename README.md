@@ -49,3 +49,5 @@ To empower individuals with *self-sovereign digital identities* and a *trustwort
 
 
 Contact address: 0xbb8b8C1a0440399Abd4A14A49611A1E7F88141a7
+<img width="1600" height="517" alt="image" src="https://github.com/user-attachments/assets/42650b6c-f1c2-4fe6-b2ee-ccc008d35cfe" />
+
